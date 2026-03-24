@@ -1,0 +1,1 @@
+SELECT max(salary) AS second_highest_salary from employee where salary < (SELECT max(salary) from employee;
